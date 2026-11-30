@@ -40,7 +40,12 @@ views:
       - ISO
       - Guiding
       - Aufnahmedatum
+      - Kamera
     sort:
+      - property: Aufnahmedatum
+        direction: DESC
+      - property: Kamera
+        direction: DESC
       - property: Brennweite (mm)
         direction: DESC
       - property: Gesamtbelichtungszeit (Sekunden)
@@ -55,8 +60,6 @@ views:
         direction: ASC
       - property: Entfernung in LJ
         direction: ASC
-      - property: Aperture
-        direction: DESC
       - property: Alternative Bezeichnung
         direction: DESC
       - property: Alter

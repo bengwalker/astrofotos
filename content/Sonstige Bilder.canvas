@@ -1,8 +1,9 @@
 {
 	"nodes":[
 		{"id":"9a13fe7fd4e6db35","type":"file","file":"db/media/BestOf2021/Milkyway_combi_2.jpg","x":-760,"y":-2920,"width":352,"height":1140},
-		{"id":"440db0d26b6e37d7","type":"file","file":"db/media/BestOf2024/IMG_2855_2.JPG","x":-240,"y":-2440,"width":682,"height":455},
-		{"id":"c2a72010f8b4b414","type":"file","file":"db/media/BestOf2021/Sofi2021.png","x":720,"y":-2350,"width":721,"height":191}
+		{"id":"c2a72010f8b4b414","type":"file","file":"db/media/BestOf2021/Sofi2021.png","x":580,"y":-2839,"width":721,"height":191},
+		{"id":"8b0c4ee06b4d71de","type":"file","file":"db/media/BestOf2026/Sofi_12_08_2026_000.jpg","x":580,"y":-2529,"width":764,"height":634},
+		{"id":"440db0d26b6e37d7","type":"file","file":"db/media/BestOf2024/IMG_2855_2.JPG","x":-240,"y":-2577,"width":682,"height":455}
 	],
 	"edges":[]
 }
