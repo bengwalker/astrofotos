@@ -46,4 +46,4 @@ UHC (OMEGON)
 ND96-0.6
 ## Kamera
 
-Canon 550Da, Canon 200D, SVBony SC311, Dwarf mini
+Canon 550Da, Canon 200D, SVBony SC311, Dwarf Mini
