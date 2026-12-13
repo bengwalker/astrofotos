@@ -15,6 +15,9 @@ views:
     order:
       - file.name
       - Aufnahmedatum
+    sort:
+      - property: Aufnahmedatum
+        direction: DESC
     image: note.file
     cardSize: 310
     imageAspectRatio: 0.6

@@ -8,5 +8,6 @@ Link:
 scheinbare Helligkeit in mag:
 Sonstiges:
 file: db/media/bestof2025/small/orion_2025.jpg
+Aufnahmedatum: 2025-03-01T22:20:00
 ---
 ![[media/bestof2025/Orion_2025.jpg]]
