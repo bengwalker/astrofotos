@@ -19,8 +19,9 @@ views:
       - property: Aufnahmedatum
         direction: DESC
     image: note.file
-    cardSize: 310
+    cardSize: 230
     imageAspectRatio: 0.6
+    imageFit: contain
   - type: table
     name: Table
     filters:
